@@ -23,8 +23,6 @@
 
 (straight-use-package '(project :type built-in))
 
-(use-package magit)
-
 ;; auto complete with company
 (use-package company)
 
@@ -37,6 +35,7 @@
 (add-to-list 'load-path "~/.emacs.d/customizations")
 (add-to-list 'load-path "~/.emacs.d/lib")
 
+(load "my-flymake.el")
 (load "my-company.el")
 (load "my-tabs.el")
 (load "my-parens.el")
@@ -67,6 +66,7 @@
 (load "my-claude.el")
 (load "my-term.el")
 (load "my-adoc.el")
+(load "my-magit.el")
 ;; (req-package-finish)
 
 ;; (advice-add 'risky-local-variable-p :override #'ignore)
